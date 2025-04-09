@@ -1,4 +1,4 @@
-Bem-vindo(a) aos projetos desenvolvidos na Disciplina de Desenvolvimento de Aplicações WEB.
+Bem-vindo(a) aos projetos desenvolvidos na Disciplina de Desenvolvimento de Aplicações WEB. Nesta Unidade Curricular do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas veremos:
 
 * Introdução ao ECMA6
 * Módulos em JavaScript
